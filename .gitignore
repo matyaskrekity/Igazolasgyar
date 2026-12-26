@@ -1,0 +1,6 @@
+# A letöltés a Releases részben van, programfájl és adat ide ne kerüljön
+*.zip
+*.exe
+*.xlsx
+*.json
+*.bin
