@@ -11,7 +11,7 @@ Windowsos és Mac-program, amely egy Excel-névsorból és egy Word-sablonból *
 | Géped | Telepítő |
 |---|---|
 | **Windows** | **[Igazolasgyar-telepito.exe](../../releases/latest/download/Igazolasgyar-telepito.exe)** |
-| **Mac** (M1 vagy újabb, legalább macOS 14) | hamarosan elérhető |
+| **Mac** (M1 vagy újabb, legalább macOS 14) | **[Igazolasgyar-telepito.dmg](../../releases/latest/download/Igazolasgyar-telepito.dmg)** |
 
 A telepítő kicsi, a programot és a PDF-készítőt telepítés közben tölti le (pár száz MB), ezért internet kell hozzá.
 
