@@ -36,4 +36,4 @@ Teszt állapotú Google-projektnél általában 7 naponta újra be kell jelentke
 
 ## Hol tárolódnak az adataid
 
-Csak a saját gépeden, a program mappájában. A 16 jegyű kódot a Windows titkosítja, így más gépen nem fejthető vissza. A Google-belépés adatai titkosítás nélkül vannak ott, ezért **a programmappát ne add tovább másnak**: a letöltőoldal linkjét küldd el neki.
+Csak a saját gépeden: Windowson a program mappájában, Macen a `~/Library/Application Support/Igazolasgyar` mappában. A 16 jegyű kódot a Windows, Macen a Kulcskarika titkosítja, így más gépen nem fejthető vissza. A Google-belépés adatai titkosítás nélkül vannak ott, ezért **a programmappát ne add tovább másnak**: a letöltőoldal linkjét küldd el neki.
