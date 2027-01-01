@@ -12,8 +12,11 @@ Windowsos és Mac-program, amely egy Excel-névsorból és egy Word-sablonból *
 |---|---|
 | **Windows** | **[Igazolasgyar-telepito.exe](../../releases/latest/download/Igazolasgyar-telepito.exe)** |
 | **Mac** (M1 vagy újabb, legalább macOS 14) | **[Igazolasgyar-telepito.dmg](../../releases/latest/download/Igazolasgyar-telepito.dmg)** |
+| **Telefon, tablet** (weboldal, **béta**) | **[Megnyitás a böngészőben](https://pontozas.elsosegelyverseny.workers.dev/app/)** |
 
 A telepítő kicsi, a programot és a PDF-készítőt telepítés közben tölti le (pár száz MB), ezért internet kell hozzá.
+
+**Webes változat (béta funkció):** telefonról és tabletről is használhatod vele az alkalmazást, telepítés nélkül, a böngészőben. Ugyanúgy emaillel vagy személyes kóddal lépsz be. Egyelőre a **Versenygyár** működik rajta, a másik három gyár a Windowsos és a Mac-programban érhető el.
 
 ## Telepítés Windowsra
 
